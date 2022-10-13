@@ -2,7 +2,9 @@ BetterThemes uses JSON theme files. Below is the format.
 
 \* = required
 
-## `ThemeData`: Object
+# `ThemeData`: Object
+
+## Information
 
 ### `name`*: String
 The name of the theme. Can contain any characters.
@@ -31,7 +33,7 @@ Can be referenced after declaration with the `@` symbol - including inside the v
 }
 ```
 
-### Styles
+## Styles
 The following are all `ThemeStyles`. `:` will be used to indicate inheritance from other properties.
 
 ### `foreground`
@@ -199,7 +201,7 @@ The style of Quick Diff removed lines. Exclude for the default.
 ### `matchingBracket` : `foreground`
 The style of matching bracket outlines.
 
-## `ThemeStyle`: Object
+# `ThemeStyle`: Object
 
 If a ThemeStyle is a string, it will be automatically converted to
 ```json
@@ -208,7 +210,7 @@ If a ThemeStyle is a string, it will be automatically converted to
 }
 ```
 
-### `color` / `colour`: String
+### `color` / `colour`*: String
 (both can be used)
 A CSS colour value that will be used for this style. May contain variable references with `@`, or reference other styles with `&`.
 
