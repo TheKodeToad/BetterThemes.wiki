@@ -1,5 +1,3 @@
-# Theme File
-
 BetterThemes uses JSON theme files. Below is the format.
 
 \* = required
