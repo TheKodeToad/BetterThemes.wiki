@@ -51,7 +51,7 @@ The selection background colour.
 ### `currentLine` : `background`
 The background used to indicate the current line.
 
-### `lineNumbers` : `foreground`
+### `lineNumber` : `foreground`
 The line number colour.
 
 ### `comment` : `foreground`
