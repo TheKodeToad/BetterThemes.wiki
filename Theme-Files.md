@@ -1,4 +1,4 @@
-BetterThemes uses JSON theme files. Below is the format.
+BetterThemes uses JSON theme files. C-style comments are allowed. Any other type of comment, or anything GSON-specific should not be used. This is because the parser will likely change in the future.
 
 \* = required
 
