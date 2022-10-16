@@ -54,6 +54,45 @@ The background used to indicate the current line.
 ### `lineNumber` : `foreground`
 The line number colour.
 
+### `error` : `foreground`
+The style of errors.
+
+### `occurence` : `currentLine`
+The style of Eclipse occurences.
+
+### `writeOccurrence` : `occurence`
+The style of Eclipse write occurences.
+
+### `textOccurrence` : `occurence`
+The style of Eclipse text occurences.
+
+### `addedLine` : `background`
+The style of Quick Diff added lines. Exclude for the default.
+
+### `modifiedLine` : `background`
+The style of Quick Diff modified lines. Exclude for the default.
+
+### `removedLine` : `background`
+The style of Quick Diff removed lines. Exclude for the default.
+
+### `matchingBracket` : `foreground`
+The style of matching bracket outlines.
+
+### `findScope` : `selectionBackground`
+The background colour used to indicate the find scope - the scope on which the find and replace dialog will act.
+
+### `searchResult` : `occurrence`
+The colour used to indicate search results.
+
+### `filteredSearchResult` : `searchResult`
+The colour used to indicate filtered search results.
+
+### `debugCurrentInstructionPointer` : `currentLine`
+The colour used to indicate the current instruction being paused on in debug mode.
+
+### `debugCallStack` : `debugCurrentInstructionPointer`
+The colour used to indicate other parts of code in the stack trace.
+
 ### `comment` : `foreground`
 The style of code comments.
 
@@ -176,30 +215,6 @@ The style of XML attributes.
 
 ### `key` : `field`
 The style of object/data keys - such as in JSON.
-
-### `error` : `foreground`
-The style of errors.
-
-### `occurence` : `currentLine`
-The style of Eclipse occurences.
-
-### `writeOccurrence` : `occurence`
-The style of Eclipse write occurences.
-
-### `textOccurrence` : `occurence`
-The style of Eclipse text occurences.
-
-### `addedLine` : `background`
-The style of Quick Diff added lines. Exclude for the default.
-
-### `modifiedLine` : `background`
-The style of Quick Diff modified lines. Exclude for the default.
-
-### `removedLine` : `background`
-The style of Quick Diff removed lines. Exclude for the default.
-
-### `matchingBracket` : `foreground`
-The style of matching bracket outlines.
 
 # `ThemeStyle`: Object
 
